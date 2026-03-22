@@ -1,0 +1,17 @@
+body{
+  background-color: #FAF9F6;
+}
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navitems{
+  display: flex;
+  list-style: none;
+}
+
+.navitem li{
+  margin-left: 20px;
+}
